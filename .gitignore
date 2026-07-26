@@ -1,0 +1,47 @@
+# Python 字节码与缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# PyInstaller 打包产物
+build/
+dist/
+*.spec
+*.manifest
+
+# 打包/构建缓存
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# 测试与覆盖率
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE / 编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 操作系统生成文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志与临时文件
+*.log
+*.tmp
+
+# 用户测试用的 MIDI 输出（避免误传示例音频）
+*_split.mid
